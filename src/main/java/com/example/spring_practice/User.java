@@ -13,6 +13,8 @@ public class User {
     @ManyToMany(mappedBy="user", cascade=CascadeType.ALL, fetch= FetchType.LAZY)
     private List<Address> address;
 
+    private String qualification;
+
 //    public User(String name, int age, Address address) {
 //        this.name = name;
 //        this.age = age;
